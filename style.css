@@ -1,0 +1,7 @@
+a[href^="<https"]{
+    color: #f00
+}
+ul + p
+{
+    font-size: 24px;
+}
