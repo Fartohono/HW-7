@@ -1,4 +1,4 @@
-a[href^="<https"]{
+a[href^="https"]{
     color: #f00
 }
 ul + p
